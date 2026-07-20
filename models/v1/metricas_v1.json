@@ -1,0 +1,31 @@
+{
+  "modelo": "KNeighborsRegressor",
+  "versao": "v1",
+  "data_treinamento": "2026-07-17",
+  "hiperparametros": {
+    "n_neighbors": 5
+  },
+  "features_utilizadas": [
+    "Leading_Current_Reactive_Power_kVarh",
+    "Lagging_Current_Power_Factor",
+    "potencia_reativa_total",
+    "WeekStatus_Weekend",
+    "Day_of_week_Monday",
+    "Day_of_week_Sunday",
+    "Day_of_week_Thursday",
+    "Day_of_week_Tuesday",
+    "Day_of_week_Wednesday",
+    "Load_Type_Maximum_Load",
+    "Load_Type_Medium_Load",
+    "periodo_dia_manha",
+    "periodo_dia_noite",
+    "periodo_dia_tarde"
+  ],
+  "n_amostras_treinamento": 35040,
+  "metricas_teste": {
+    "MAE": 2.004003710045662,
+    "MSE": 21.477734522260274,
+    "RMSE": 4.634407677606737,
+    "R2": 0.9811055577883654
+  }
+}
